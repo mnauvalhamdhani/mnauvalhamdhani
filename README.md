@@ -60,7 +60,7 @@ Pin repository terbaik kamu di profil, atau tulis di sini:
 
 | Proyek | Deskripsi | Teknologi |
 |--------|-----------|-----------|
-| [👉 nama-repo](https://github.com/mnauvalhamdhani/nama-repo) | Deskripsi singkat proyek | Laravel, MySQL |
+| [LokaNugas](https://github.com/mnauvalhamdhani/LokaNugas) | Pelacak vibe, tingkat kebisingan (dB), kestabilan WiFi, ketersediaan colokan, dan pola jam ramai spot nugas (kafe, perpustakaan, coworking) berbasis Laravel & MySQL. | Laravel, MySQL |
 | [👉 nama-repo](https://github.com/mnauvalhamdhani/nama-repo) | Deskripsi singkat proyek | React, Node.js |
 
 ---
