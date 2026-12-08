@@ -13,10 +13,10 @@
 
 ### 👨‍💻 Tentang Saya
 
-- 🔭 Sedang mengerjakan: **👉 nama proyek**
-- 🌱 Sedang belajar: **👉 teknologi yang sedang dipelajari**
-- 💬 Tanya saya soal: **👉 topik keahlian kamu**
-- 📍 Berdomisili di: **👉 kota, Indonesia**
+- 🔭 Sedang mengerjakan: **👉 AIoT-Otomation**
+- 🌱 Sedang belajar: **👉 AIoT**
+- 💬 Tanya saya soal: **👉 IoT**
+- 📍 Berdomisili di: **👉 Jember, Indonesia**
 - ⚡ Fun fact: **👉 hal unik tentang kamu**
 
 ---
@@ -61,7 +61,7 @@ Pin repository terbaik kamu di profil, atau tulis di sini:
 | Proyek | Deskripsi | Teknologi |
 |--------|-----------|-----------|
 | [LokaNugas](https://github.com/mnauvalhamdhani/LokaNugas) | Pelacak vibe, tingkat kebisingan (dB), kestabilan WiFi, ketersediaan colokan, dan pola jam ramai spot nugas (kafe, perpustakaan, coworking) berbasis Laravel & MySQL. | Laravel, MySQL |
-| [👉 nama-repo](https://github.com/mnauvalhamdhani/nama-repo) | Deskripsi singkat proyek | React, Node.js |
+| [RePres](https://github.com/mnauvalhamdhani/RePres) | Fullstack User Management CRUD app built with React 19 (Vite), Express 5, Sequelize ORM, and MySQL. Features a RESTful API, duplicate-email validation, and automatic schema sync. |
 
 ---
 
