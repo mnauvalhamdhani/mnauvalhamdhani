@@ -13,11 +13,11 @@
 
 ### 👨‍💻 Tentang Saya
 
-- 🔭 Sedang mengerjakan: **👉 AIoT-Otomation**
-- 🌱 Sedang belajar: **👉 AIoT**
-- 💬 Tanya saya soal: **👉 IoT**
-- 📍 Berdomisili di: **👉 Jember, Indonesia**
-- ⚡ Fun fact: **👉 hal unik tentang kamu**
+-  Sedang mengerjakan: **👉 AIoT-Otomation**
+-  Sedang belajar: **👉 AIoT**
+-  Tanya saya soal: **👉 IoT**
+-  Berdomisili di: **👉 Pasuruan, Indonesia**
+-  Fun fact: **👉 hal unik tentang kamu**
 
 ---
 
@@ -59,16 +59,16 @@ Pin repository terbaik kamu di profil, atau tulis di sini:
 | Proyek | Deskripsi | Teknologi |
 |--------|-----------|-----------|
 | [LokaNugas](https://github.com/mnauvalhamdhani/LokaNugas) | Pelacak vibe, tingkat kebisingan (dB), kestabilan WiFi, ketersediaan colokan, dan pola jam ramai spot nugas (kafe, perpustakaan, coworking) berbasis Laravel & MySQL. | Laravel, MySQL |
-| [RePres](https://github.com/mnauvalhamdhani/RePres) | Fullstack User Management CRUD app built with React 19 (Vite), Express 5, Sequelize ORM, and MySQL. Features a RESTful API, duplicate-email validation, and automatic schema sync. |
+| [RePres](https://github.com/mnauvalhamdhani/RePres) | Fullstack User Management CRUD app built with React 19 (Vite), Express 5, Sequelize ORM, and MySQL. Features a RESTful API, duplicate-email validation, and automatic schema sync. | React, Express |
 
 ---
 
 ### 🤝 Terhubung dengan Saya
 
 <p align="left">
-  <a href="https://linkedin.com/in/👉username"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://instagram.com/👉username"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="mailto:👉email@example.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/muhammad-nauval-hamdhani-b2524b397"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://instagram.com/👉Nauval.hamdhani"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="mailto:👉muhammad.nauval.hamdhani@gamil.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 <p align="center">
